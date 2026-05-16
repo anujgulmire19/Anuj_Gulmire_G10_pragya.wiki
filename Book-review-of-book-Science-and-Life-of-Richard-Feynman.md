@@ -1,6 +1,6 @@
 ## Book Review: *Genius: The Life and Science of Richard Feynman* by James Gleick
 
-James Gleick’s *Genius* is not just a biography; it is a sprawling, intellectually rigorous exploration of what it means to possess a mind that works differently from everyone else’s. While Feynman’s own books (like *Surely You’re Joking, Mr. Feynman!*) focus on his "curious character" and bongo-playing antics, Gleick digs into the actual **mechanics of his brilliance**.
+James Gleick’s *Genius* is not just a biography; it is a sprawling, exploration of what it means to possess a mind that works differently from everyone else’s. While Feynman’s own books (like *Surely You’re Joking, Mr. Feynman!*) focus on his "curious character", Gleick digs into the actual **mechanics of his brilliance**.
 
 ### The Dual Narrative
 Gleick masterfully balances two difficult threads:
