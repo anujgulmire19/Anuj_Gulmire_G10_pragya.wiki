@@ -4,7 +4,7 @@ James Gleick’s *Genius* is not just a biography; it is a sprawling, exploratio
 
 ### The Dual Narrative
 Gleick masterfully balances two difficult threads:
-* **The Human Story:** We see Feynman’s grief over his first wife, Arline, his eccentricities at Los Alamos, and his disdain for the "pomp and circumstance" of the Nobel Prize.
+* **The Human Story:** We see Feynman’s grief over his first wife, Arline, his eccentricities at Los Alamos, and his disdain for the ceremony of the Nobel Prize.
 * **The Scientific Story:** The book doesn't shy away from the physics. It tracks the evolution of quantum mechanics, explaining how Feynman moved away from traditional equations to create **Feynman Diagrams**—a visual shorthand for the behavior of subatomic particles.
 
 ### Strengths
