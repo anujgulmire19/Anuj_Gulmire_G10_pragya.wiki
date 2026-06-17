@@ -7,11 +7,13 @@ To help you explore the book from different angles, this review is structured us
 3. **Draft 3: The Polished Review** – A publication-ready, balanced piece of literary criticism that weighs the book’s strengths against its flaws.
 ---
 ## Draft 1: The Gut Reaction (Focus on Core Narrative)
+
 Sudipto Das’s biography of Sir J.C. Bose reads less like a dry academic chronicle and more like an immersive historical novel. Right from the opening chapters, you are pulled into the vibrant, turbulent atmosphere of the Bengal Renaissance and the oppressive weight of British colonial rule. 
 What makes this book hit home is how it highlights Bose's vulnerability alongside his genius. He wasn't just a clinical mind in a lab; he was a man who felt deeply connected to nature and the socio-political struggles of his country. Das captures how frustrating it must have been for Bose—pioneering the science behind wireless communication, radio, and semiconductor diodes, only to watch Western contemporaries like Marconi take the spotlight and the credit. 
 The book beautifully frames his transition from physics to plant neurobiology as a natural evolution of his philosophy: a lifelong quest to prove that all life and matter are interconnected. His rich network of relationships with icons like Rabindranath Tagore, Swami Vivekananda, and Sister Nivedita shows that his scientific pursuits were heavily intertwined with India's intellectual fight for self-reliance. It’s an eye-opening, deeply humanizing look at a forgotten giant.
 ---
 ## Draft 2: The Analytical Lens (Focus on Themes & Execution)
+
 ### Narrative Style and Structure
 Das, an IIT Kharagpur alumnus and historical fiction writer, leverages his storytelling background to inject creative non-fiction elements into the biography. He utilizes limited, contextually grounded dialogue and evocative scene-setting to paint a multi-dimensional portrait of Bose. The book acts as a chronological ledger but separates itself by deeply focusing on the socio-political milieu of late 19th and early 20th-century India. 
 ### Key Thematic Pillars
@@ -21,7 +23,8 @@ Das, an IIT Kharagpur alumnus and historical fiction writer, leverages his story
 ### Technical and Biographical Critique
 While the integration of Vedic philosophy and Western science is seamless, the book occasionally bogs down in highly dense, technical descriptions of electrical circuits and wave apparatuses that might alienate casual readers. Furthermore, Das’s intense admiration for Bose occasionally borders on hagiography, presenting him almost flawlessly while taking a somewhat aggressive stance toward his Western contemporaries.
 ---
-## Draft 3: The Polished Review (Publication-Ready)
+## Draft 3: The Polished Review (Publication-Ready
+
 ### Resurrecting India’s First Modern Polymath
 In *Jagadish Chandra Bose: The Reluctant Physicist*, author Sudipto Das accomplishes a vital piece of historical restoration. Decades after his passing, Sir J.C. Bose is finally receiving posthumous credit as a father of radio science, a pioneer in semiconductor technology, and the founder of plant neurobiology. Das sets out to deconstruct the "Boseian myth," delivering a biography that is as much an examination of colonial politics and the intellectual awakening of India as it is a scientific record.
 
